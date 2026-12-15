@@ -84,7 +84,7 @@ write.csv(tab, "results/income_specifications_full.csv", row.names = FALSE)
 # Key terms across the three models
 key <- tab %>%
   filter(term %in% c(income_terms, "FKTMasindrano", "FKTMahalevona Sud",
-                     "FKTAntanambao", "Tanety_Surf")) %>%
+                     "FKTTanambao", "Tanety_Surf")) %>%
   mutate(across(c(pct, pct_lo, pct_hi), ~ round(.x, 1)), p = signif(p, 2)) %>%
   select(spec, term, pct, pct_lo, pct_hi, p, effect)
 print(key, row.names = FALSE)

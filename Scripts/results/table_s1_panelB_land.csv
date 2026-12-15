@@ -5,12 +5,6 @@
 "Ankovana","Pasture without cloves",0.0453947368421053,7.89473684210526
 "Ankovana","Forest land",0.467105263157895,48.6842105263158
 "Ankovana","Fallow land",0.330263157894737,51.3157894736842
-"Antanambao","Upland fields",1.53333333333333,98.4126984126984
-"Antanambao","Irrigated rice paddies",0.462748861818629,88.8888888888889
-"Antanambao","Pasture with cloves",0.155555555555556,26.984126984127
-"Antanambao","Pasture without cloves",0.0827301587301587,17.4603174603175
-"Antanambao","Forest land",0.25952380952381,30.1587301587302
-"Antanambao","Fallow land",0.561904761904762,47.6190476190476
 "Fizono","Upland fields",1.66551401869159,100
 "Fizono","Irrigated rice paddies",0.374721075128595,78.5046728971963
 "Fizono","Pasture with cloves",0.194299065420561,17.7570093457944
@@ -35,6 +29,12 @@
 "Masindrano","Pasture without cloves",0.025,17.741935483871
 "Masindrano","Forest land",0.0419354838709677,12.9032258064516
 "Masindrano","Fallow land",0.0959677419354839,25.8064516129032
+"Tanambao","Upland fields",1.53333333333333,98.4126984126984
+"Tanambao","Irrigated rice paddies",0.462748861818629,88.8888888888889
+"Tanambao","Pasture with cloves",0.155555555555556,26.984126984127
+"Tanambao","Pasture without cloves",0.0827301587301587,17.4603174603175
+"Tanambao","Forest land",0.25952380952381,30.1587301587302
+"Tanambao","Fallow land",0.561904761904762,47.6190476190476
 "All villages","Upland fields",1.35302205882353,97.7941176470588
 "All villages","Irrigated rice paddies",0.466953659370725,85.2941176470588
 "All villages","Pasture with cloves",0.110357843137255,18.3823529411765

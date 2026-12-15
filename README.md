@@ -71,7 +71,7 @@ Ethnicity, native status and livelihood shares in Table S1, and the pilot survey
 
 - Follow-up bid corrected for households that rejected an initial offer of MGA 125,000 (MGA 250,000 offered).
 - Income variables corrected. In the previous version, income was stored as log(1 + x) for agricultural income (A) and forest income (F), and total income as the sum of the two logs, log[(1 + A)(1 + F)], which is not log(1 + total income). In version 2.1.0, A and F were converted back to US$ (`agri_income_usd`, `forest_income_usd`), total income is A + F (`total_income_usd`), and the model uses `log_total_income` = log(1 + A + F). The forest income share F / (A + F) was added. See `codebook_income.csv`.
-- Village name harmonised to Antanambao.
+- Village name corrected to Tanambao, the name used locally (the previous version used Antanambao).
 - New analyses: first-answer estimates and bivariate probit (04, 09), budgets (05), income specifications (06), confidence and open-ended answers (07), ISCED education (08), refusals to answer the valuation question (10), descriptive statistics for Table S1 (01).
 - The data preparation step from the previous dataset version is not archived; the archive starts from the corrected dataset.
 

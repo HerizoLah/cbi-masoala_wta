@@ -126,7 +126,7 @@ label_map <- c(
   "Pasture_surface"        = "Pasture with cloves",
   "Pasture_Surf"           = "Pasture without cloves",
   "Fallow_surf"            = "Fallow land",
-  "FKTAntanambao"          = "Antanambao",
+  "FKTTanambao"          = "Tanambao",
   "FKTFizono"              = "Fizono",
   "FKTMahalevona Nord"     = "Mahalevona Nord",
   "FKTMahalevona Sud"      = "Mahalevona Sud",
