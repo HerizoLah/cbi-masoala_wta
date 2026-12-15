@@ -38,8 +38,8 @@ stopifnot(all(d$bid2[d$resp1 == 1] < d$bid1[d$resp1 == 1]))
 stopifnot(all(d$bid2[d$resp1 == 0] > d$bid1[d$resp1 == 0]))
 cat("Analysed households:", nrow(d), "\n\n")
 
-# Reproduce Table 1
-table1 <- d %>%
+# Bid schedule and acceptance (Appendix S1 Table S3)
+bid_table <- d %>%
   group_by(bid1 = round(bid1, 1)) %>%
   summarise(
     n            = n(),
@@ -50,7 +50,7 @@ table1 <- d %>%
     acc_high_no  = round(100 * mean(resp2[resp1 == 0]), 1),
     .groups = "drop"
   )
-print(table1)
+print(bid_table)
 
 # Part A: single-bounded Turnbull (first answer only) ----
 # With one response per person the data are "current status" data, and the
@@ -250,7 +250,7 @@ print(round(lr(ll_full, ll_db, 3), 4))
 
 # Save outputs ----
 if (!dir.exists("results")) dir.create("results", recursive = TRUE)
-write.csv(table1, "results/table1_recomputed.csv", row.names = FALSE)
+write.csv(bid_table, "results/table_s3_bid_acceptance.csv", row.names = FALSE)
 write.csv(sb_tab, "results/turnbull_single_bounded.csv", row.names = FALSE)
 write.csv(F_ci,   "results/turnbull_single_bounded_bootCI.csv", row.names = FALSE)
 write.csv(

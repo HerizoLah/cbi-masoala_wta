@@ -1,5 +1,5 @@
 # 08_education_isced.R
-# Education of the household head (Table 2):
+# Education of the household head (Appendix S1 Table S1, Panel C):
 #   - ISCED 2011 attainment levels from years of schooling
 #   - attendance categories comparable with the national DHS
 #
@@ -69,7 +69,7 @@ attend_gender <- pct_table(df, "attendance", by = "Head_Gender")
 
 # Printed with one decimal; saved unrounded
 show <- function(x) print(mutate(x, percent = round(percent, 1)))
-cat("\nISCED 2011 attainment, all heads (Table 2):\n");   show(isced_all)
+cat("\nISCED 2011 attainment, all heads (Table S1, Panel C):\n");   show(isced_all)
 cat("\nISCED 2011 attainment by gender of the head:\n");  show(isced_gender)
 cat("\nHighest cycle attended by gender (comparison with DHS):\n")
 show(attend_gender)

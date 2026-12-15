@@ -28,15 +28,13 @@ Scripts/
 | `01_descriptives.R` | Table S1 Panel A (village n, head age, education, household size, village Turnbull estimates), Panel B (land by village), Panel C (household characteristics and income); income figures and forest shares in Supplementary Method 7 | `results/table_s1_panel*.csv`, `income_summary.csv` |
 | `02_analysis.R` | Table 1 (double-bounded median interval, restricted mean, truncation point, 3.6% mass above it); interval regression (main text, Table S7 "both answers") | `results/turnbull_*.csv`, `res_turnbull.rds`, `model_interval.rds`, `coef_table.*`, `model_fit.csv` |
 | `03_figures.R` | Figure 1, Figure 2 | `results/figures/figure1_turnbull_survival.png`, `figure2_wta_regression.png` |
-| `04_sensitivity_first_response_bivariate.R` | Table S3 (bid schedule and acceptance); first-answer Turnbull median interval (Table 1, Table S5 Turnbull column); bootstrap shares in Supplementary Method 6; Table S6 (bivariate probit, LR tests) | `results/table1_recomputed.csv` (now Table S3), `turnbull_single_bounded*.csv`, `sensitivity_followup_summary.csv` |
-| `05_table_s3_budgets.R` | Table 1 MGA and annual values; Table S8 double-bounded rows (per person values, budgets, acceptance); per-person values in the main text | `results/table_s3_unrounded.csv` (now Table S8), `table_s3_divisor4_unrounded.csv` |
+| `04_sensitivity_first_response_bivariate.R` | Table S3 (bid schedule and acceptance); first-answer Turnbull median interval (Table 1, Table S5 Turnbull column); bootstrap shares in Supplementary Method 6; Table S6 (bivariate probit, LR tests) | `results/table_s3_bid_acceptance.csv`, `turnbull_single_bounded*.csv`, `sensitivity_followup_summary.csv` |
+| `05_table_s8_budgets.R` | Table 1 MGA and annual values; Table S8 double-bounded rows (per person values, budgets, acceptance); per-person values in the main text | `results/table_s8_budgets.csv`, `table_s8_budgets_divisor4.csv` (household size rounded to 4) |
 | `06_income_specification.R` | Supplementary Method 7 (income components entered separately, LR test of equal coefficients) | `results/income_specifications_full.csv` |
 | `07_confidence_analysis.R` | Supplementary Method 9 and Table S9; restricted mean with lower endpoint and midpoint conventions (Supplementary Method 5) | `results/confidence_distribution.csv`, `open_ended_wta_by_confidence.csv`, `turnbull_sensitivity_confidence.csv` |
 | `08_education_isced.R` | ISCED 2011 attainment (Table S1 Panel C, main text); comparison with DHS by gender | `results/education_*.csv` |
 | `09_first_response.R` | Table S5 (acceptance and exact 95% CI); Table S7 "first answers only"; Table S8 first-answer rows | `results/first_answer_*.csv`, `model_interval_first_answer.rds` |
 | `10_valuation_refusals.R` | Reasons for declining and comparison of decliners (Supplementary Method 4, main text limitations) | `results/refusal_reasons.csv`, `refusal_comparison.csv`, `refusal_by_village.csv` |
-
-Note: some script comments use the table numbers of the first submission (Table 1 and Table 3). Current numbering: the bid table is Table S3 and the budget table is Table S8.
 
 ## Data
 
