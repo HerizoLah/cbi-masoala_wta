@@ -1,0 +1,43 @@
+"village","land_type","mean_ha","pct_holding"
+"Ankovana","Upland fields",1.43618421052632,97.3684210526316
+"Ankovana","Irrigated rice paddies",0.41344604243166,88.1578947368421
+"Ankovana","Pasture with cloves",0.0414473684210526,11.8421052631579
+"Ankovana","Pasture without cloves",0.0453947368421053,7.89473684210526
+"Ankovana","Forest land",0.467105263157895,48.6842105263158
+"Ankovana","Fallow land",0.330263157894737,51.3157894736842
+"Antanambao","Upland fields",1.53333333333333,98.4126984126984
+"Antanambao","Irrigated rice paddies",0.462748861818629,88.8888888888889
+"Antanambao","Pasture with cloves",0.155555555555556,26.984126984127
+"Antanambao","Pasture without cloves",0.0827301587301587,17.4603174603175
+"Antanambao","Forest land",0.25952380952381,30.1587301587302
+"Antanambao","Fallow land",0.561904761904762,47.6190476190476
+"Fizono","Upland fields",1.66551401869159,100
+"Fizono","Irrigated rice paddies",0.374721075128595,78.5046728971963
+"Fizono","Pasture with cloves",0.194299065420561,17.7570093457944
+"Fizono","Pasture without cloves",0.110771028037383,19.6261682242991
+"Fizono","Forest land",0.829929906542056,54.2056074766355
+"Fizono","Fallow land",0.584579439252336,51.4018691588785
+"Mahalevona Nord","Upland fields",1.75857142857143,100
+"Mahalevona Nord","Irrigated rice paddies",0.368623108157992,85.7142857142857
+"Mahalevona Nord","Pasture with cloves",0.0238095238095238,4.76190476190476
+"Mahalevona Nord","Pasture without cloves",0.154761904761905,9.52380952380952
+"Mahalevona Nord","Forest land",0.202380952380952,23.8095238095238
+"Mahalevona Nord","Fallow land",0.154761904761905,19.047619047619
+"Mahalevona Sud","Upland fields",0.926113924050633,94.9367088607595
+"Mahalevona Sud","Irrigated rice paddies",0.505484741438524,92.4050632911392
+"Mahalevona Sud","Pasture with cloves",0.0721518987341772,18.9873417721519
+"Mahalevona Sud","Pasture without cloves",0.094873417721519,12.6582278481013
+"Mahalevona Sud","Forest land",0.253227848101266,18.9873417721519
+"Mahalevona Sud","Fallow land",0.19873417721519,21.5189873417722
+"Masindrano","Upland fields",0.935161290322581,96.7741935483871
+"Masindrano","Irrigated rice paddies",0.680201300325081,80.6451612903226
+"Masindrano","Pasture with cloves",0.0820322580645161,22.5806451612903
+"Masindrano","Pasture without cloves",0.025,17.741935483871
+"Masindrano","Forest land",0.0419354838709677,12.9032258064516
+"Masindrano","Fallow land",0.0959677419354839,25.8064516129032
+"All villages","Upland fields",1.35302205882353,97.7941176470588
+"All villages","Irrigated rice paddies",0.466953659370725,85.2941176470588
+"All villages","Pasture with cloves",0.110357843137255,18.3823529411765
+"All villages","Pasture without cloves",0.0804154411764706,14.9509803921569
+"All villages","Forest land",0.410557598039216,34.8039215686275
+"All villages","Fallow land",0.362622549019608,39.4607843137255

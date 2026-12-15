@@ -1,0 +1,3 @@
+"comparison","n_declined","n_other","female_head_pct_declined","female_head_pct_other","female_head_p_fisher","hh_size_mean_declined","hh_size_mean_other","hh_size_p_mw","head_age_mean_declined","head_age_mean_other","head_age_p_mw","education_median_declined","education_median_other","education_p_mw"
+"Accepted (all)",32,416,37.5,18.75,0.0194649937885025,3.1875,4.35817307692308,0.000666304114374715,43.34375,44.4735576923077,0.603384974507532,5,5,0.794034017434476
+"Analysed",32,408,37.5,18.8725490196078,0.0199165282178365,3.1875,4.36274509803922,0.000706694709054223,43.34375,44.5392156862745,0.595565871626633,5,5,0.75628377290468

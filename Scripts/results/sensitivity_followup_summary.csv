@@ -1,0 +1,6 @@
+"model","lower_or_est","upper_or_NA","rho","logLik"
+"Single-bounded Turnbull (median interval)",11.5500115500116,17.3250173250173,NA,NA
+"Bivariate probit, initial question",12.8962858662287,NA,0.0979000595664377,-504.214029651757
+"Bivariate probit, follow-up question",24.7307028263774,NA,0.0979000595664377,-504.214029651757
+"Bivariate probit, same distribution",18.3044502243129,NA,0.0448944910594578,-514.690381632997
+"Double-bounded interval log-normal",22.0917630359994,NA,1,-536.672264846401

@@ -1,0 +1,8 @@
+"variable","description","replaces"
+"agri_income_usd","Annual agricultural income, US$ per household per year (MGA / 4329)","exp(farming_income) - 1"
+"forest_income_usd","Annual income from forest products, US$ per household per year (MGA / 4329)","exp(wildproduct_income) - 1"
+"total_income_usd","Total annual income, agri_income_usd + forest_income_usd",""
+"log_agri_income","log(1 + agri_income_usd)","farming_income"
+"log_forest_income","log(1 + forest_income_usd)","wildproduct_income"
+"log_total_income","log(1 + total_income_usd)","total_annual_income (was log[(1+A)(1+F)], corrected)"
+"forest_income_share","forest_income_usd / total_income_usd (NA if total income is zero)",""

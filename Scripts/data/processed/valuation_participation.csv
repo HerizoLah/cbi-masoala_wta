@@ -1,0 +1,449 @@
+"hh_id","village","participation","exclusion_reason","head_gender","head_age","head_education_years","hh_size","adults","children","reason_recorded","reason_future_generations","reason_fear_uncertainty","reason_custom","reason_distrust_payment","reason_refuses_any_money"
+"P001","Ankovana","Accepted, analysed",NA,"Man",21,8,3,2,1,NA,NA,NA,NA,NA,NA
+"P002","Ankovana","Accepted, analysed",NA,"Man",22,6,3,2,1,NA,NA,NA,NA,NA,NA
+"P003","Ankovana","Accepted, analysed",NA,"Man",23,7,7,3,4,NA,NA,NA,NA,NA,NA
+"P004","Ankovana","Accepted, analysed",NA,"Man",24,6,3,2,1,NA,NA,NA,NA,NA,NA
+"P005","Ankovana","Accepted, analysed",NA,"Man",24,4,2,2,0,NA,NA,NA,NA,NA,NA
+"P006","Ankovana","Accepted, analysed",NA,"Woman",25,0,4,2,2,NA,NA,NA,NA,NA,NA
+"P007","Ankovana","Accepted, analysed",NA,"Woman",28,5,1,1,0,NA,NA,NA,NA,NA,NA
+"P008","Ankovana","Accepted, analysed",NA,"Man",28,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P009","Ankovana","Accepted, analysed",NA,"Man",28,4,2,2,0,NA,NA,NA,NA,NA,NA
+"P010","Ankovana","Accepted, analysed",NA,"Man",29,8,4,2,2,NA,NA,NA,NA,NA,NA
+"P011","Ankovana","Accepted, analysed",NA,"Man",29,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P012","Ankovana","Accepted, analysed",NA,"Woman",30,1,5,1,4,NA,NA,NA,NA,NA,NA
+"P013","Ankovana","Accepted, analysed",NA,"Man",30,9,4,2,2,NA,NA,NA,NA,NA,NA
+"P014","Ankovana","Accepted, analysed",NA,"Man",30,5,6,3,3,NA,NA,NA,NA,NA,NA
+"P015","Ankovana","Accepted, analysed",NA,"Man",30,9,2,2,0,NA,NA,NA,NA,NA,NA
+"P016","Ankovana","Accepted, analysed",NA,"Man",31,2,2,1,1,NA,NA,NA,NA,NA,NA
+"P017","Ankovana","Accepted, analysed",NA,"Man",32,2,6,2,4,NA,NA,NA,NA,NA,NA
+"P018","Ankovana","Accepted, analysed",NA,"Man",32,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P019","Ankovana","Accepted, analysed",NA,"Man",32,6,3,2,1,NA,NA,NA,NA,NA,NA
+"P020","Ankovana","Accepted, analysed",NA,"Man",33,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P021","Ankovana","Accepted, analysed",NA,"Woman",33,4,7,2,5,NA,NA,NA,NA,NA,NA
+"P022","Ankovana","Accepted, analysed",NA,"Man",34,5,9,2,7,NA,NA,NA,NA,NA,NA
+"P023","Ankovana","Accepted, analysed",NA,"Man",34,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P024","Ankovana","Accepted, analysed",NA,"Man",35,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P025","Ankovana","Accepted, analysed",NA,"Man",35,3,5,3,2,NA,NA,NA,NA,NA,NA
+"P026","Ankovana","Accepted, analysed",NA,"Man",35,10,8,3,5,NA,NA,NA,NA,NA,NA
+"P027","Ankovana","Accepted, analysed",NA,"Man",35,1,4,2,2,NA,NA,NA,NA,NA,NA
+"P028","Ankovana","Accepted, analysed",NA,"Man",35,5,5,3,2,NA,NA,NA,NA,NA,NA
+"P029","Ankovana","Accepted, analysed",NA,"Woman",35,4,4,1,3,NA,NA,NA,NA,NA,NA
+"P030","Ankovana","Accepted, analysed",NA,"Man",35,1,7,2,5,NA,NA,NA,NA,NA,NA
+"P031","Ankovana","Accepted, analysed",NA,"Man",36,0,8,2,6,NA,NA,NA,NA,NA,NA
+"P032","Ankovana","Accepted, analysed",NA,"Man",36,5,8,3,5,NA,NA,NA,NA,NA,NA
+"P033","Ankovana","Accepted, analysed",NA,"Man",37,3,5,3,2,NA,NA,NA,NA,NA,NA
+"P034","Ankovana","Accepted, analysed",NA,"Man",38,5,7,3,4,NA,NA,NA,NA,NA,NA
+"P035","Ankovana","Accepted, analysed",NA,"Man",38,3,4,2,2,NA,NA,NA,NA,NA,NA
+"P036","Ankovana","Accepted, analysed",NA,"Man",38,2,6,2,4,NA,NA,NA,NA,NA,NA
+"P037","Ankovana","Accepted, analysed",NA,"Man",38,0,5,2,3,NA,NA,NA,NA,NA,NA
+"P038","Ankovana","Accepted, analysed",NA,"Man",38,11,8,2,6,NA,NA,NA,NA,NA,NA
+"P039","Ankovana","Accepted, analysed",NA,"Man",39,3,12,2,10,NA,NA,NA,NA,NA,NA
+"P040","Ankovana","Accepted, analysed",NA,"Man",39,4,4,2,2,NA,NA,NA,NA,NA,NA
+"P041","Ankovana","Accepted, analysed",NA,"Man",40,3,6,3,3,NA,NA,NA,NA,NA,NA
+"P042","Ankovana","Accepted, analysed",NA,"Man",40,1,7,4,3,NA,NA,NA,NA,NA,NA
+"P043","Ankovana","Accepted, analysed",NA,"Man",40,0,4,2,2,NA,NA,NA,NA,NA,NA
+"P044","Ankovana","Accepted, analysed",NA,"Woman",40,5,4,1,3,NA,NA,NA,NA,NA,NA
+"P045","Ankovana","Accepted, analysed",NA,"Man",42,0,4,2,2,NA,NA,NA,NA,NA,NA
+"P046","Ankovana","Accepted, analysed",NA,"Man",44,2,5,2,3,NA,NA,NA,NA,NA,NA
+"P047","Ankovana","Accepted, analysed",NA,"Man",44,9,7,2,5,NA,NA,NA,NA,NA,NA
+"P048","Ankovana","Accepted, analysed",NA,"Man",44,0,12,3,9,NA,NA,NA,NA,NA,NA
+"P049","Ankovana","Accepted, analysed",NA,"Man",45,0,9,3,6,NA,NA,NA,NA,NA,NA
+"P050","Ankovana","Accepted, analysed",NA,"Man",45,3,7,2,5,NA,NA,NA,NA,NA,NA
+"P051","Ankovana","Accepted, analysed",NA,"Man",45,1,6,3,3,NA,NA,NA,NA,NA,NA
+"P052","Ankovana","Accepted, analysed",NA,"Man",45,3,5,3,2,NA,NA,NA,NA,NA,NA
+"P053","Ankovana","Accepted, analysed",NA,"Man",45,0,7,2,5,NA,NA,NA,NA,NA,NA
+"P054","Ankovana","Accepted, analysed",NA,"Man",45,0,8,4,4,NA,NA,NA,NA,NA,NA
+"P055","Ankovana","Accepted, analysed",NA,"Man",45,3,4,3,1,NA,NA,NA,NA,NA,NA
+"P056","Ankovana","Accepted, analysed",NA,"Man",45,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P057","Ankovana","Accepted, analysed",NA,"Man",48,2,4,2,2,NA,NA,NA,NA,NA,NA
+"P058","Ankovana","Accepted, analysed",NA,"Man",49,7,4,2,2,NA,NA,NA,NA,NA,NA
+"P059","Ankovana","Accepted, analysed",NA,"Woman",50,1,2,1,1,NA,NA,NA,NA,NA,NA
+"P060","Ankovana","Accepted, analysed",NA,"Man",52,6,5,2,3,NA,NA,NA,NA,NA,NA
+"P061","Ankovana","Accepted, analysed",NA,"Man",52,2,5,2,3,NA,NA,NA,NA,NA,NA
+"P062","Ankovana","Accepted, analysed",NA,"Woman",53,1,3,1,2,NA,NA,NA,NA,NA,NA
+"P063","Ankovana","Accepted, analysed",NA,"Woman",53,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P064","Ankovana","Accepted, analysed",NA,"Man",54,0,12,2,10,NA,NA,NA,NA,NA,NA
+"P065","Ankovana","Accepted, analysed",NA,"Man",60,3,6,3,3,NA,NA,NA,NA,NA,NA
+"P066","Ankovana","Accepted, analysed",NA,"Woman",60,3,2,2,0,NA,NA,NA,NA,NA,NA
+"P067","Ankovana","Accepted, analysed",NA,"Man",60,9,5,3,2,NA,NA,NA,NA,NA,NA
+"P068","Ankovana","Accepted, analysed",NA,"Man",60,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P069","Ankovana","Accepted, analysed",NA,"Man",63,1,6,2,4,NA,NA,NA,NA,NA,NA
+"P070","Ankovana","Accepted, analysed",NA,"Man",63,0,5,3,2,NA,NA,NA,NA,NA,NA
+"P071","Ankovana","Accepted, analysed",NA,"Woman",65,12,1,1,0,NA,NA,NA,NA,NA,NA
+"P072","Ankovana","Accepted, analysed",NA,"Man",66,1,3,2,1,NA,NA,NA,NA,NA,NA
+"P073","Ankovana","Accepted, analysed",NA,"Man",67,0,2,2,0,NA,NA,NA,NA,NA,NA
+"P074","Ankovana","Accepted, analysed",NA,"Woman",75,1,1,1,0,NA,NA,NA,NA,NA,NA
+"P075","Ankovana","Accepted, analysed",NA,"Man",78,0,4,1,3,NA,NA,NA,NA,NA,NA
+"P076","Ankovana","Accepted, analysed",NA,"Man",100,0,2,2,0,NA,NA,NA,NA,NA,NA
+"P077","Ankovana","Accepted, excluded","Missing agricultural production data","Man",32,2,5,2,3,NA,NA,NA,NA,NA,NA
+"P078","Ankovana","Declined valuation question",NA,"Woman",19,5,3,1,2,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P079","Ankovana","Declined valuation question",NA,"Man",30,7,2,2,0,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P080","Ankovana","Declined valuation question",NA,"Man",39,1,7,2,5,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P081","Antanambao","Accepted, analysed",NA,"Man",20,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P082","Antanambao","Accepted, analysed",NA,"Man",23,4,3,2,1,NA,NA,NA,NA,NA,NA
+"P083","Antanambao","Accepted, analysed",NA,"Man",24,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P084","Antanambao","Accepted, analysed",NA,"Man",26,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P085","Antanambao","Accepted, analysed",NA,"Man",26,9,4,3,1,NA,NA,NA,NA,NA,NA
+"P086","Antanambao","Accepted, analysed",NA,"Woman",28,15,5,2,3,NA,NA,NA,NA,NA,NA
+"P087","Antanambao","Accepted, analysed",NA,"Woman",28,6,2,1,1,NA,NA,NA,NA,NA,NA
+"P088","Antanambao","Accepted, analysed",NA,"Man",28,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P089","Antanambao","Accepted, analysed",NA,"Woman",28,5,3,1,2,NA,NA,NA,NA,NA,NA
+"P090","Antanambao","Accepted, analysed",NA,"Man",29,9,4,2,2,NA,NA,NA,NA,NA,NA
+"P091","Antanambao","Accepted, analysed",NA,"Man",30,11,3,2,1,NA,NA,NA,NA,NA,NA
+"P092","Antanambao","Accepted, analysed",NA,"Man",30,10,3,2,1,NA,NA,NA,NA,NA,NA
+"P093","Antanambao","Accepted, analysed",NA,"Man",31,6,4,2,2,NA,NA,NA,NA,NA,NA
+"P094","Antanambao","Accepted, analysed",NA,"Man",32,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P095","Antanambao","Accepted, analysed",NA,"Man",32,4,5,2,3,NA,NA,NA,NA,NA,NA
+"P096","Antanambao","Accepted, analysed",NA,"Man",34,8,4,2,2,NA,NA,NA,NA,NA,NA
+"P097","Antanambao","Accepted, analysed",NA,"Man",35,7,8,2,6,NA,NA,NA,NA,NA,NA
+"P098","Antanambao","Accepted, analysed",NA,"Man",35,3,6,2,4,NA,NA,NA,NA,NA,NA
+"P099","Antanambao","Accepted, analysed",NA,"Woman",35,1,4,2,2,NA,NA,NA,NA,NA,NA
+"P100","Antanambao","Accepted, analysed",NA,"Man",35,9,2,2,0,NA,NA,NA,NA,NA,NA
+"P101","Antanambao","Accepted, analysed",NA,"Man",37,12,2,1,1,NA,NA,NA,NA,NA,NA
+"P102","Antanambao","Accepted, analysed",NA,"Man",40,1,5,2,3,NA,NA,NA,NA,NA,NA
+"P103","Antanambao","Accepted, analysed",NA,"Man",40,6,5,2,3,NA,NA,NA,NA,NA,NA
+"P104","Antanambao","Accepted, analysed",NA,"Man",40,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P105","Antanambao","Accepted, analysed",NA,"Man",40,9,8,2,6,NA,NA,NA,NA,NA,NA
+"P106","Antanambao","Accepted, analysed",NA,"Man",41,1,5,3,2,NA,NA,NA,NA,NA,NA
+"P107","Antanambao","Accepted, analysed",NA,"Man",42,4,4,2,2,NA,NA,NA,NA,NA,NA
+"P108","Antanambao","Accepted, analysed",NA,"Man",42,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P109","Antanambao","Accepted, analysed",NA,"Woman",42,5,1,1,0,NA,NA,NA,NA,NA,NA
+"P110","Antanambao","Accepted, analysed",NA,"Man",43,3,5,3,2,NA,NA,NA,NA,NA,NA
+"P111","Antanambao","Accepted, analysed",NA,"Man",44,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P112","Antanambao","Accepted, analysed",NA,"Woman",44,1,3,1,2,NA,NA,NA,NA,NA,NA
+"P113","Antanambao","Accepted, analysed",NA,"Man",45,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P114","Antanambao","Accepted, analysed",NA,"Woman",46,0,4,1,3,NA,NA,NA,NA,NA,NA
+"P115","Antanambao","Accepted, analysed",NA,"Man",46,5,6,2,4,NA,NA,NA,NA,NA,NA
+"P116","Antanambao","Accepted, analysed",NA,"Man",48,2,4,2,2,NA,NA,NA,NA,NA,NA
+"P117","Antanambao","Accepted, analysed",NA,"Man",48,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P118","Antanambao","Accepted, analysed",NA,"Man",50,3,4,2,2,NA,NA,NA,NA,NA,NA
+"P119","Antanambao","Accepted, analysed",NA,"Man",50,6,5,4,1,NA,NA,NA,NA,NA,NA
+"P120","Antanambao","Accepted, analysed",NA,"Man",52,6,5,2,3,NA,NA,NA,NA,NA,NA
+"P121","Antanambao","Accepted, analysed",NA,"Man",52,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P122","Antanambao","Accepted, analysed",NA,"Man",52,0,1,1,0,NA,NA,NA,NA,NA,NA
+"P123","Antanambao","Accepted, analysed",NA,"Man",53,3,7,3,4,NA,NA,NA,NA,NA,NA
+"P124","Antanambao","Accepted, analysed",NA,"Man",55,5,6,4,2,NA,NA,NA,NA,NA,NA
+"P125","Antanambao","Accepted, analysed",NA,"Man",56,9,2,1,1,NA,NA,NA,NA,NA,NA
+"P126","Antanambao","Accepted, analysed",NA,"Man",56,3,7,4,3,NA,NA,NA,NA,NA,NA
+"P127","Antanambao","Accepted, analysed",NA,"Woman",57,2,1,1,0,NA,NA,NA,NA,NA,NA
+"P128","Antanambao","Accepted, analysed",NA,"Man",57,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P129","Antanambao","Accepted, analysed",NA,"Man",59,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P130","Antanambao","Accepted, analysed",NA,"Man",60,1,4,3,1,NA,NA,NA,NA,NA,NA
+"P131","Antanambao","Accepted, analysed",NA,"Man",62,3,3,3,0,NA,NA,NA,NA,NA,NA
+"P132","Antanambao","Accepted, analysed",NA,"Man",63,0,4,2,2,NA,NA,NA,NA,NA,NA
+"P133","Antanambao","Accepted, analysed",NA,"Man",64,12,2,2,0,NA,NA,NA,NA,NA,NA
+"P134","Antanambao","Accepted, analysed",NA,"Woman",65,3,2,1,1,NA,NA,NA,NA,NA,NA
+"P135","Antanambao","Accepted, analysed",NA,"Man",66,3,8,3,5,NA,NA,NA,NA,NA,NA
+"P136","Antanambao","Accepted, analysed",NA,"Man",67,4,4,2,2,NA,NA,NA,NA,NA,NA
+"P137","Antanambao","Accepted, analysed",NA,"Man",71,4,3,3,0,NA,NA,NA,NA,NA,NA
+"P138","Antanambao","Accepted, analysed",NA,"Man",72,2,2,2,0,NA,NA,NA,NA,NA,NA
+"P139","Antanambao","Accepted, analysed",NA,"Man",73,5,1,1,0,NA,NA,NA,NA,NA,NA
+"P140","Antanambao","Accepted, analysed",NA,"Man",73,6,2,2,0,NA,NA,NA,NA,NA,NA
+"P141","Antanambao","Accepted, analysed",NA,"Woman",75,3,5,4,1,NA,NA,NA,NA,NA,NA
+"P142","Antanambao","Accepted, analysed",NA,"Man",79,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P143","Antanambao","Accepted, analysed",NA,"Man",80,4,3,3,0,NA,NA,NA,NA,NA,NA
+"P144","Antanambao","Accepted, excluded","Follow-up bid not in the bid schedule","Man",44,8,4,2,2,NA,NA,NA,NA,NA,NA
+"P145","Antanambao","Accepted, excluded","No answer to the bid question","Man",53,1,5,2,3,NA,NA,NA,NA,NA,NA
+"P146","Antanambao","Declined valuation question",NA,"Man",25,7,3,2,1,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P147","Antanambao","Declined valuation question",NA,"Man",30,4,4,2,2,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P148","Antanambao","Declined valuation question",NA,"Man",31,15,1,1,0,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P149","Antanambao","Declined valuation question",NA,"Woman",35,5,3,1,2,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"P150","Antanambao","Declined valuation question",NA,"Woman",45,3,2,1,1,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P151","Antanambao","Declined valuation question",NA,"Man",50,5,5,2,3,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P152","Antanambao","Declined valuation question",NA,"Woman",54,4,1,1,0,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P153","Antanambao","Declined valuation question",NA,"Woman",64,1,1,1,0,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P154","Antanambao","Declined valuation question",NA,"Man",65,5,8,5,3,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P155","Antanambao","Declined valuation question",NA,"Man",67,5,4,4,0,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P156","Antanambao","Declined valuation question",NA,"Woman",85,1,1,1,0,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P157","Fizono","Accepted, analysed",NA,"Man",20,8,3,2,1,NA,NA,NA,NA,NA,NA
+"P158","Fizono","Accepted, analysed",NA,"Man",23,7,5,2,3,NA,NA,NA,NA,NA,NA
+"P159","Fizono","Accepted, analysed",NA,"Man",24,7,3,2,1,NA,NA,NA,NA,NA,NA
+"P160","Fizono","Accepted, analysed",NA,"Man",25,1,5,2,3,NA,NA,NA,NA,NA,NA
+"P161","Fizono","Accepted, analysed",NA,"Man",25,9,2,2,0,NA,NA,NA,NA,NA,NA
+"P162","Fizono","Accepted, analysed",NA,"Man",26,1,6,3,3,NA,NA,NA,NA,NA,NA
+"P163","Fizono","Accepted, analysed",NA,"Man",27,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P164","Fizono","Accepted, analysed",NA,"Man",28,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P165","Fizono","Accepted, analysed",NA,"Man",28,3,2,2,0,NA,NA,NA,NA,NA,NA
+"P166","Fizono","Accepted, analysed",NA,"Man",29,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P167","Fizono","Accepted, analysed",NA,"Man",29,7,4,2,2,NA,NA,NA,NA,NA,NA
+"P168","Fizono","Accepted, analysed",NA,"Man",29,16,3,3,0,NA,NA,NA,NA,NA,NA
+"P169","Fizono","Accepted, analysed",NA,"Man",29,14,3,2,1,NA,NA,NA,NA,NA,NA
+"P170","Fizono","Accepted, analysed",NA,"Man",30,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P171","Fizono","Accepted, analysed",NA,"Man",30,4,5,2,3,NA,NA,NA,NA,NA,NA
+"P172","Fizono","Accepted, analysed",NA,"Woman",30,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P173","Fizono","Accepted, analysed",NA,"Man",32,3,4,2,2,NA,NA,NA,NA,NA,NA
+"P174","Fizono","Accepted, analysed",NA,"Woman",32,3,4,1,3,NA,NA,NA,NA,NA,NA
+"P175","Fizono","Accepted, analysed",NA,"Man",32,8,6,2,4,NA,NA,NA,NA,NA,NA
+"P176","Fizono","Accepted, analysed",NA,"Man",32,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P177","Fizono","Accepted, analysed",NA,"Man",33,8,5,2,3,NA,NA,NA,NA,NA,NA
+"P178","Fizono","Accepted, analysed",NA,"Woman",34,8,3,2,1,NA,NA,NA,NA,NA,NA
+"P179","Fizono","Accepted, analysed",NA,"Man",34,6,5,2,3,NA,NA,NA,NA,NA,NA
+"P180","Fizono","Accepted, analysed",NA,"Man",34,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P181","Fizono","Accepted, analysed",NA,"Woman",34,5,4,1,3,NA,NA,NA,NA,NA,NA
+"P182","Fizono","Accepted, analysed",NA,"Man",35,10,6,2,4,NA,NA,NA,NA,NA,NA
+"P183","Fizono","Accepted, analysed",NA,"Man",35,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P184","Fizono","Accepted, analysed",NA,"Man",35,4,6,2,4,NA,NA,NA,NA,NA,NA
+"P185","Fizono","Accepted, analysed",NA,"Man",35,12,5,3,2,NA,NA,NA,NA,NA,NA
+"P186","Fizono","Accepted, analysed",NA,"Man",35,4,4,2,2,NA,NA,NA,NA,NA,NA
+"P187","Fizono","Accepted, analysed",NA,"Man",36,4,4,2,2,NA,NA,NA,NA,NA,NA
+"P188","Fizono","Accepted, analysed",NA,"Man",36,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P189","Fizono","Accepted, analysed",NA,"Man",36,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P190","Fizono","Accepted, analysed",NA,"Man",36,8,3,2,1,NA,NA,NA,NA,NA,NA
+"P191","Fizono","Accepted, analysed",NA,"Woman",36,2,4,2,2,NA,NA,NA,NA,NA,NA
+"P192","Fizono","Accepted, analysed",NA,"Man",36,9,6,2,4,NA,NA,NA,NA,NA,NA
+"P193","Fizono","Accepted, analysed",NA,"Woman",37,8,6,4,2,NA,NA,NA,NA,NA,NA
+"P194","Fizono","Accepted, analysed",NA,"Man",37,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P195","Fizono","Accepted, analysed",NA,"Man",37,7,5,2,3,NA,NA,NA,NA,NA,NA
+"P196","Fizono","Accepted, analysed",NA,"Man",37,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P197","Fizono","Accepted, analysed",NA,"Man",38,9,1,1,0,NA,NA,NA,NA,NA,NA
+"P198","Fizono","Accepted, analysed",NA,"Man",38,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P199","Fizono","Accepted, analysed",NA,"Man",38,9,8,1,7,NA,NA,NA,NA,NA,NA
+"P200","Fizono","Accepted, analysed",NA,"Man",38,6,7,4,3,NA,NA,NA,NA,NA,NA
+"P201","Fizono","Accepted, analysed",NA,"Man",39,9,8,3,5,NA,NA,NA,NA,NA,NA
+"P202","Fizono","Accepted, analysed",NA,"Man",39,3,2,2,0,NA,NA,NA,NA,NA,NA
+"P203","Fizono","Accepted, analysed",NA,"Man",40,0,6,3,3,NA,NA,NA,NA,NA,NA
+"P204","Fizono","Accepted, analysed",NA,"Woman",40,0,6,2,4,NA,NA,NA,NA,NA,NA
+"P205","Fizono","Accepted, analysed",NA,"Woman",41,3,5,3,2,NA,NA,NA,NA,NA,NA
+"P206","Fizono","Accepted, analysed",NA,"Man",42,2,4,2,2,NA,NA,NA,NA,NA,NA
+"P207","Fizono","Accepted, analysed",NA,"Woman",43,9,6,3,3,NA,NA,NA,NA,NA,NA
+"P208","Fizono","Accepted, analysed",NA,"Woman",43,9,4,2,2,NA,NA,NA,NA,NA,NA
+"P209","Fizono","Accepted, analysed",NA,"Man",43,9,7,2,5,NA,NA,NA,NA,NA,NA
+"P210","Fizono","Accepted, analysed",NA,"Man",44,2,1,1,0,NA,NA,NA,NA,NA,NA
+"P211","Fizono","Accepted, analysed",NA,"Man",45,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P212","Fizono","Accepted, analysed",NA,"Man",45,3,9,2,7,NA,NA,NA,NA,NA,NA
+"P213","Fizono","Accepted, analysed",NA,"Man",45,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P214","Fizono","Accepted, analysed",NA,"Woman",45,0,4,3,1,NA,NA,NA,NA,NA,NA
+"P215","Fizono","Accepted, analysed",NA,"Man",45,0,5,2,3,NA,NA,NA,NA,NA,NA
+"P216","Fizono","Accepted, analysed",NA,"Man",46,3,7,4,3,NA,NA,NA,NA,NA,NA
+"P217","Fizono","Accepted, analysed",NA,"Man",46,9,9,3,6,NA,NA,NA,NA,NA,NA
+"P218","Fizono","Accepted, analysed",NA,"Man",47,6,7,2,5,NA,NA,NA,NA,NA,NA
+"P219","Fizono","Accepted, analysed",NA,"Man",47,2,3,2,1,NA,NA,NA,NA,NA,NA
+"P220","Fizono","Accepted, analysed",NA,"Man",47,0,3,2,1,NA,NA,NA,NA,NA,NA
+"P221","Fizono","Accepted, analysed",NA,"Man",48,4,5,2,3,NA,NA,NA,NA,NA,NA
+"P222","Fizono","Accepted, analysed",NA,"Man",48,5,7,2,5,NA,NA,NA,NA,NA,NA
+"P223","Fizono","Accepted, analysed",NA,"Man",49,5,12,3,9,NA,NA,NA,NA,NA,NA
+"P224","Fizono","Accepted, analysed",NA,"Man",50,9,6,3,3,NA,NA,NA,NA,NA,NA
+"P225","Fizono","Accepted, analysed",NA,"Man",50,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P226","Fizono","Accepted, analysed",NA,"Woman",50,1,4,2,2,NA,NA,NA,NA,NA,NA
+"P227","Fizono","Accepted, analysed",NA,"Man",51,5,7,4,3,NA,NA,NA,NA,NA,NA
+"P228","Fizono","Accepted, analysed",NA,"Man",52,9,3,3,0,NA,NA,NA,NA,NA,NA
+"P229","Fizono","Accepted, analysed",NA,"Man",52,1,8,4,4,NA,NA,NA,NA,NA,NA
+"P230","Fizono","Accepted, analysed",NA,"Man",52,5,8,4,4,NA,NA,NA,NA,NA,NA
+"P231","Fizono","Accepted, analysed",NA,"Man",54,5,6,4,2,NA,NA,NA,NA,NA,NA
+"P232","Fizono","Accepted, analysed",NA,"Man",54,9,5,2,3,NA,NA,NA,NA,NA,NA
+"P233","Fizono","Accepted, analysed",NA,"Man",55,8,5,2,3,NA,NA,NA,NA,NA,NA
+"P234","Fizono","Accepted, analysed",NA,"Man",56,9,2,2,0,NA,NA,NA,NA,NA,NA
+"P235","Fizono","Accepted, analysed",NA,"Woman",56,5,5,1,4,NA,NA,NA,NA,NA,NA
+"P236","Fizono","Accepted, analysed",NA,"Man",56,4,9,6,3,NA,NA,NA,NA,NA,NA
+"P237","Fizono","Accepted, analysed",NA,"Woman",56,5,2,2,0,NA,NA,NA,NA,NA,NA
+"P238","Fizono","Accepted, analysed",NA,"Man",57,7,9,2,7,NA,NA,NA,NA,NA,NA
+"P239","Fizono","Accepted, analysed",NA,"Man",58,3,6,3,3,NA,NA,NA,NA,NA,NA
+"P240","Fizono","Accepted, analysed",NA,"Man",58,7,5,2,3,NA,NA,NA,NA,NA,NA
+"P241","Fizono","Accepted, analysed",NA,"Man",60,3,3,1,2,NA,NA,NA,NA,NA,NA
+"P242","Fizono","Accepted, analysed",NA,"Man",60,12,5,2,3,NA,NA,NA,NA,NA,NA
+"P243","Fizono","Accepted, analysed",NA,"Woman",60,2,4,2,2,NA,NA,NA,NA,NA,NA
+"P244","Fizono","Accepted, analysed",NA,"Woman",60,9,8,3,5,NA,NA,NA,NA,NA,NA
+"P245","Fizono","Accepted, analysed",NA,"Woman",62,5,2,1,1,NA,NA,NA,NA,NA,NA
+"P246","Fizono","Accepted, analysed",NA,"Man",62,5,8,4,4,NA,NA,NA,NA,NA,NA
+"P247","Fizono","Accepted, analysed",NA,"Man",63,2,7,3,4,NA,NA,NA,NA,NA,NA
+"P248","Fizono","Accepted, analysed",NA,"Man",64,2,11,2,9,NA,NA,NA,NA,NA,NA
+"P249","Fizono","Accepted, analysed",NA,"Man",65,8,7,2,5,NA,NA,NA,NA,NA,NA
+"P250","Fizono","Accepted, analysed",NA,"Man",65,2,5,2,3,NA,NA,NA,NA,NA,NA
+"P251","Fizono","Accepted, analysed",NA,"Man",65,1,6,5,1,NA,NA,NA,NA,NA,NA
+"P252","Fizono","Accepted, analysed",NA,"Woman",66,3,4,2,2,NA,NA,NA,NA,NA,NA
+"P253","Fizono","Accepted, analysed",NA,"Woman",66,5,2,1,1,NA,NA,NA,NA,NA,NA
+"P254","Fizono","Accepted, analysed",NA,"Woman",66,4,3,1,2,NA,NA,NA,NA,NA,NA
+"P255","Fizono","Accepted, analysed",NA,"Man",69,3,6,3,3,NA,NA,NA,NA,NA,NA
+"P256","Fizono","Accepted, analysed",NA,"Man",69,1,7,2,5,NA,NA,NA,NA,NA,NA
+"P257","Fizono","Accepted, analysed",NA,"Man",70,2,3,1,2,NA,NA,NA,NA,NA,NA
+"P258","Fizono","Accepted, analysed",NA,"Man",70,7,3,2,1,NA,NA,NA,NA,NA,NA
+"P259","Fizono","Accepted, analysed",NA,"Man",70,1,1,1,0,NA,NA,NA,NA,NA,NA
+"P260","Fizono","Accepted, analysed",NA,"Man",70,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P261","Fizono","Accepted, analysed",NA,"Man",70,3,6,2,4,NA,NA,NA,NA,NA,NA
+"P262","Fizono","Accepted, analysed",NA,"Man",73,3,6,6,0,NA,NA,NA,NA,NA,NA
+"P263","Fizono","Accepted, analysed",NA,"Woman",77,5,2,2,0,NA,NA,NA,NA,NA,NA
+"P264","Fizono","Accepted, excluded","No answer to the bid question","Man",20,9,2,2,0,NA,NA,NA,NA,NA,NA
+"P265","Fizono","Accepted, excluded","Missing follow-up answer","Woman",34,7,4,1,3,NA,NA,NA,NA,NA,NA
+"P266","Fizono","Accepted, excluded","Duplicate record","Man",52,9,3,3,0,NA,NA,NA,NA,NA,NA
+"P267","Fizono","Declined valuation question",NA,"Man",30,12,3,2,1,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P268","Fizono","Declined valuation question",NA,"Woman",30,6,3,1,2,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE
+"P269","Fizono","Declined valuation question",NA,"Man",30,4,3,2,1,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE
+"P270","Fizono","Declined valuation question",NA,"Man",30,4,2,2,0,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P271","Fizono","Declined valuation question",NA,"Woman",42,4,5,3,2,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P272","Fizono","Declined valuation question",NA,"Man",59,10,1,1,0,TRUE,FALSE,TRUE,TRUE,FALSE,TRUE
+"P273","Mahalevona Nord","Accepted, analysed",NA,"Man",24,9,2,2,0,NA,NA,NA,NA,NA,NA
+"P274","Mahalevona Nord","Accepted, analysed",NA,"Woman",26,8,2,1,1,NA,NA,NA,NA,NA,NA
+"P275","Mahalevona Nord","Accepted, analysed",NA,"Man",27,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P276","Mahalevona Nord","Accepted, analysed",NA,"Man",27,12,5,3,2,NA,NA,NA,NA,NA,NA
+"P277","Mahalevona Nord","Accepted, analysed",NA,"Man",28,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P278","Mahalevona Nord","Accepted, analysed",NA,"Man",30,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P279","Mahalevona Nord","Accepted, analysed",NA,"Man",32,3,4,2,2,NA,NA,NA,NA,NA,NA
+"P280","Mahalevona Nord","Accepted, analysed",NA,"Man",35,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P281","Mahalevona Nord","Accepted, analysed",NA,"Man",36,9,6,2,4,NA,NA,NA,NA,NA,NA
+"P282","Mahalevona Nord","Accepted, analysed",NA,"Woman",36,5,2,2,0,NA,NA,NA,NA,NA,NA
+"P283","Mahalevona Nord","Accepted, analysed",NA,"Man",42,2,4,2,2,NA,NA,NA,NA,NA,NA
+"P284","Mahalevona Nord","Accepted, analysed",NA,"Man",43,1,3,2,1,NA,NA,NA,NA,NA,NA
+"P285","Mahalevona Nord","Accepted, analysed",NA,"Man",45,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P286","Mahalevona Nord","Accepted, analysed",NA,"Man",51,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P287","Mahalevona Nord","Accepted, analysed",NA,"Woman",52,2,4,2,2,NA,NA,NA,NA,NA,NA
+"P288","Mahalevona Nord","Accepted, analysed",NA,"Man",53,1,4,2,2,NA,NA,NA,NA,NA,NA
+"P289","Mahalevona Nord","Accepted, analysed",NA,"Man",54,5,4,3,1,NA,NA,NA,NA,NA,NA
+"P290","Mahalevona Nord","Accepted, analysed",NA,"Man",54,1,4,3,1,NA,NA,NA,NA,NA,NA
+"P291","Mahalevona Nord","Accepted, analysed",NA,"Man",60,9,6,2,4,NA,NA,NA,NA,NA,NA
+"P292","Mahalevona Nord","Accepted, analysed",NA,"Woman",60,0,3,1,2,NA,NA,NA,NA,NA,NA
+"P293","Mahalevona Nord","Accepted, analysed",NA,"Man",64,4,6,4,2,NA,NA,NA,NA,NA,NA
+"P294","Mahalevona Nord","Declined valuation question",NA,"Man",50,4,7,3,4,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P295","Mahalevona Sud","Accepted, analysed",NA,"Woman",25,7,2,1,1,NA,NA,NA,NA,NA,NA
+"P296","Mahalevona Sud","Accepted, analysed",NA,"Man",25,9,2,2,0,NA,NA,NA,NA,NA,NA
+"P297","Mahalevona Sud","Accepted, analysed",NA,"Man",25,11,2,2,0,NA,NA,NA,NA,NA,NA
+"P298","Mahalevona Sud","Accepted, analysed",NA,"Man",26,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P299","Mahalevona Sud","Accepted, analysed",NA,"Man",27,7,4,2,2,NA,NA,NA,NA,NA,NA
+"P300","Mahalevona Sud","Accepted, analysed",NA,"Man",28,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P301","Mahalevona Sud","Accepted, analysed",NA,"Man",28,7,4,2,2,NA,NA,NA,NA,NA,NA
+"P302","Mahalevona Sud","Accepted, analysed",NA,"Man",28,4,3,3,0,NA,NA,NA,NA,NA,NA
+"P303","Mahalevona Sud","Accepted, analysed",NA,"Man",28,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P304","Mahalevona Sud","Accepted, analysed",NA,"Man",29,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P305","Mahalevona Sud","Accepted, analysed",NA,"Woman",29,8,1,1,0,NA,NA,NA,NA,NA,NA
+"P306","Mahalevona Sud","Accepted, analysed",NA,"Man",29,9,4,2,2,NA,NA,NA,NA,NA,NA
+"P307","Mahalevona Sud","Accepted, analysed",NA,"Man",30,4,3,2,1,NA,NA,NA,NA,NA,NA
+"P308","Mahalevona Sud","Accepted, analysed",NA,"Man",31,12,5,4,1,NA,NA,NA,NA,NA,NA
+"P309","Mahalevona Sud","Accepted, analysed",NA,"Woman",32,6,3,2,1,NA,NA,NA,NA,NA,NA
+"P310","Mahalevona Sud","Accepted, analysed",NA,"Man",32,6,4,2,2,NA,NA,NA,NA,NA,NA
+"P311","Mahalevona Sud","Accepted, analysed",NA,"Woman",32,13,11,6,5,NA,NA,NA,NA,NA,NA
+"P312","Mahalevona Sud","Accepted, analysed",NA,"Man",32,12,2,2,0,NA,NA,NA,NA,NA,NA
+"P313","Mahalevona Sud","Accepted, analysed",NA,"Man",32,7,3,2,1,NA,NA,NA,NA,NA,NA
+"P314","Mahalevona Sud","Accepted, analysed",NA,"Woman",32,8,2,1,1,NA,NA,NA,NA,NA,NA
+"P315","Mahalevona Sud","Accepted, analysed",NA,"Woman",32,5,2,1,1,NA,NA,NA,NA,NA,NA
+"P316","Mahalevona Sud","Accepted, analysed",NA,"Man",34,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P317","Mahalevona Sud","Accepted, analysed",NA,"Man",35,10,4,2,2,NA,NA,NA,NA,NA,NA
+"P318","Mahalevona Sud","Accepted, analysed",NA,"Man",36,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P319","Mahalevona Sud","Accepted, analysed",NA,"Man",37,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P320","Mahalevona Sud","Accepted, analysed",NA,"Man",37,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P321","Mahalevona Sud","Accepted, analysed",NA,"Woman",38,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P322","Mahalevona Sud","Accepted, analysed",NA,"Woman",39,5,7,2,5,NA,NA,NA,NA,NA,NA
+"P323","Mahalevona Sud","Accepted, analysed",NA,"Man",40,4,5,3,2,NA,NA,NA,NA,NA,NA
+"P324","Mahalevona Sud","Accepted, analysed",NA,"Man",40,6,3,2,1,NA,NA,NA,NA,NA,NA
+"P325","Mahalevona Sud","Accepted, analysed",NA,"Man",40,2,3,2,1,NA,NA,NA,NA,NA,NA
+"P326","Mahalevona Sud","Accepted, analysed",NA,"Man",42,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P327","Mahalevona Sud","Accepted, analysed",NA,"Man",43,2,2,2,0,NA,NA,NA,NA,NA,NA
+"P328","Mahalevona Sud","Accepted, analysed",NA,"Man",43,5,2,2,0,NA,NA,NA,NA,NA,NA
+"P329","Mahalevona Sud","Accepted, analysed",NA,"Man",45,4,5,2,3,NA,NA,NA,NA,NA,NA
+"P330","Mahalevona Sud","Accepted, analysed",NA,"Man",45,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P331","Mahalevona Sud","Accepted, analysed",NA,"Man",45,1,4,4,0,NA,NA,NA,NA,NA,NA
+"P332","Mahalevona Sud","Accepted, analysed",NA,"Man",45,6,5,2,3,NA,NA,NA,NA,NA,NA
+"P333","Mahalevona Sud","Accepted, analysed",NA,"Man",45,5,7,2,5,NA,NA,NA,NA,NA,NA
+"P334","Mahalevona Sud","Accepted, analysed",NA,"Man",45,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P335","Mahalevona Sud","Accepted, analysed",NA,"Man",46,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P336","Mahalevona Sud","Accepted, analysed",NA,"Woman",46,0,3,2,1,NA,NA,NA,NA,NA,NA
+"P337","Mahalevona Sud","Accepted, analysed",NA,"Man",47,12,6,4,2,NA,NA,NA,NA,NA,NA
+"P338","Mahalevona Sud","Accepted, analysed",NA,"Woman",48,5,1,1,0,NA,NA,NA,NA,NA,NA
+"P339","Mahalevona Sud","Accepted, analysed",NA,"Man",48,1,6,4,2,NA,NA,NA,NA,NA,NA
+"P340","Mahalevona Sud","Accepted, analysed",NA,"Man",48,5,6,2,4,NA,NA,NA,NA,NA,NA
+"P341","Mahalevona Sud","Accepted, analysed",NA,"Man",49,5,5,3,2,NA,NA,NA,NA,NA,NA
+"P342","Mahalevona Sud","Accepted, analysed",NA,"Man",49,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P343","Mahalevona Sud","Accepted, analysed",NA,"Man",50,10,3,2,1,NA,NA,NA,NA,NA,NA
+"P344","Mahalevona Sud","Accepted, analysed",NA,"Man",50,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P345","Mahalevona Sud","Accepted, analysed",NA,"Woman",50,0,4,2,2,NA,NA,NA,NA,NA,NA
+"P346","Mahalevona Sud","Accepted, analysed",NA,"Man",51,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P347","Mahalevona Sud","Accepted, analysed",NA,"Woman",51,5,1,1,0,NA,NA,NA,NA,NA,NA
+"P348","Mahalevona Sud","Accepted, analysed",NA,"Man",52,8,2,1,1,NA,NA,NA,NA,NA,NA
+"P349","Mahalevona Sud","Accepted, analysed",NA,"Man",52,4,4,3,1,NA,NA,NA,NA,NA,NA
+"P350","Mahalevona Sud","Accepted, analysed",NA,"Woman",52,8,4,2,2,NA,NA,NA,NA,NA,NA
+"P351","Mahalevona Sud","Accepted, analysed",NA,"Man",52,8,3,2,1,NA,NA,NA,NA,NA,NA
+"P352","Mahalevona Sud","Accepted, analysed",NA,"Man",52,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P353","Mahalevona Sud","Accepted, analysed",NA,"Man",53,8,5,3,2,NA,NA,NA,NA,NA,NA
+"P354","Mahalevona Sud","Accepted, analysed",NA,"Man",54,4,6,3,3,NA,NA,NA,NA,NA,NA
+"P355","Mahalevona Sud","Accepted, analysed",NA,"Woman",54,6,2,1,1,NA,NA,NA,NA,NA,NA
+"P356","Mahalevona Sud","Accepted, analysed",NA,"Man",58,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P357","Mahalevona Sud","Accepted, analysed",NA,"Man",58,2,4,4,0,NA,NA,NA,NA,NA,NA
+"P358","Mahalevona Sud","Accepted, analysed",NA,"Man",59,9,8,4,4,NA,NA,NA,NA,NA,NA
+"P359","Mahalevona Sud","Accepted, analysed",NA,"Man",60,1,7,4,3,NA,NA,NA,NA,NA,NA
+"P360","Mahalevona Sud","Accepted, analysed",NA,"Man",60,3,4,4,0,NA,NA,NA,NA,NA,NA
+"P361","Mahalevona Sud","Accepted, analysed",NA,"Man",60,5,5,5,0,NA,NA,NA,NA,NA,NA
+"P362","Mahalevona Sud","Accepted, analysed",NA,"Woman",62,4,2,1,1,NA,NA,NA,NA,NA,NA
+"P363","Mahalevona Sud","Accepted, analysed",NA,"Man",62,9,6,4,2,NA,NA,NA,NA,NA,NA
+"P364","Mahalevona Sud","Accepted, analysed",NA,"Woman",63,5,5,3,2,NA,NA,NA,NA,NA,NA
+"P365","Mahalevona Sud","Accepted, analysed",NA,"Man",63,1,6,2,4,NA,NA,NA,NA,NA,NA
+"P366","Mahalevona Sud","Accepted, analysed",NA,"Man",66,1,4,2,2,NA,NA,NA,NA,NA,NA
+"P367","Mahalevona Sud","Accepted, analysed",NA,"Man",67,13,7,4,3,NA,NA,NA,NA,NA,NA
+"P368","Mahalevona Sud","Accepted, analysed",NA,"Woman",68,5,5,3,2,NA,NA,NA,NA,NA,NA
+"P369","Mahalevona Sud","Accepted, analysed",NA,"Man",69,5,1,1,0,NA,NA,NA,NA,NA,NA
+"P370","Mahalevona Sud","Accepted, analysed",NA,"Man",74,2,1,1,0,NA,NA,NA,NA,NA,NA
+"P371","Mahalevona Sud","Accepted, analysed",NA,"Woman",75,5,6,1,5,NA,NA,NA,NA,NA,NA
+"P372","Mahalevona Sud","Accepted, analysed",NA,"Woman",78,0,1,1,0,NA,NA,NA,NA,NA,NA
+"P373","Mahalevona Sud","Accepted, analysed",NA,"Woman",79,12,2,1,1,NA,NA,NA,NA,NA,NA
+"P374","Mahalevona Sud","Accepted, excluded","Removed during manual data processing","Man",45,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P375","Mahalevona Sud","Declined valuation question",NA,"Man",32,12,2,2,0,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE
+"P376","Mahalevona Sud","Declined valuation question",NA,"Woman",42,4,3,1,2,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P377","Mahalevona Sud","Declined valuation question",NA,"Man",45,5,5,3,2,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE
+"P378","Mahalevona Sud","Declined valuation question",NA,"Woman",46,9,3,1,2,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P379","Mahalevona Sud","Declined valuation question",NA,"Woman",51,4,2,1,1,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P380","Mahalevona Sud","Declined valuation question",NA,"Man",60,5,4,2,2,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE
+"P381","Masindrano","Accepted, analysed",NA,"Man",20,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P382","Masindrano","Accepted, analysed",NA,"Man",21,3,3,2,1,NA,NA,NA,NA,NA,NA
+"P383","Masindrano","Accepted, analysed",NA,"Man",23,1,3,2,1,NA,NA,NA,NA,NA,NA
+"P384","Masindrano","Accepted, analysed",NA,"Man",24,9,5,2,3,NA,NA,NA,NA,NA,NA
+"P385","Masindrano","Accepted, analysed",NA,"Woman",25,6,3,1,2,NA,NA,NA,NA,NA,NA
+"P386","Masindrano","Accepted, analysed",NA,"Woman",25,4,2,1,1,NA,NA,NA,NA,NA,NA
+"P387","Masindrano","Accepted, analysed",NA,"Man",25,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P388","Masindrano","Accepted, analysed",NA,"Man",25,4,2,2,0,NA,NA,NA,NA,NA,NA
+"P389","Masindrano","Accepted, analysed",NA,"Man",26,12,3,3,0,NA,NA,NA,NA,NA,NA
+"P390","Masindrano","Accepted, analysed",NA,"Man",27,6,4,2,2,NA,NA,NA,NA,NA,NA
+"P391","Masindrano","Accepted, analysed",NA,"Man",28,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P392","Masindrano","Accepted, analysed",NA,"Woman",29,8,2,1,1,NA,NA,NA,NA,NA,NA
+"P393","Masindrano","Accepted, analysed",NA,"Man",30,7,6,2,4,NA,NA,NA,NA,NA,NA
+"P394","Masindrano","Accepted, analysed",NA,"Man",30,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P395","Masindrano","Accepted, analysed",NA,"Man",30,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P396","Masindrano","Accepted, analysed",NA,"Woman",30,12,3,1,2,NA,NA,NA,NA,NA,NA
+"P397","Masindrano","Accepted, analysed",NA,"Man",30,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P398","Masindrano","Accepted, analysed",NA,"Man",33,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P399","Masindrano","Accepted, analysed",NA,"Man",33,11,3,2,1,NA,NA,NA,NA,NA,NA
+"P400","Masindrano","Accepted, analysed",NA,"Man",34,4,4,3,1,NA,NA,NA,NA,NA,NA
+"P401","Masindrano","Accepted, analysed",NA,"Man",34,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P402","Masindrano","Accepted, analysed",NA,"Man",34,7,3,2,1,NA,NA,NA,NA,NA,NA
+"P403","Masindrano","Accepted, analysed",NA,"Woman",34,9,5,1,4,NA,NA,NA,NA,NA,NA
+"P404","Masindrano","Accepted, analysed",NA,"Man",34,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P405","Masindrano","Accepted, analysed",NA,"Man",35,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P406","Masindrano","Accepted, analysed",NA,"Man",35,3,5,2,3,NA,NA,NA,NA,NA,NA
+"P407","Masindrano","Accepted, analysed",NA,"Man",36,1,7,4,3,NA,NA,NA,NA,NA,NA
+"P408","Masindrano","Accepted, analysed",NA,"Man",37,6,5,2,3,NA,NA,NA,NA,NA,NA
+"P409","Masindrano","Accepted, analysed",NA,"Man",39,12,4,2,2,NA,NA,NA,NA,NA,NA
+"P410","Masindrano","Accepted, analysed",NA,"Man",39,1,6,2,4,NA,NA,NA,NA,NA,NA
+"P411","Masindrano","Accepted, analysed",NA,"Man",40,4,5,2,3,NA,NA,NA,NA,NA,NA
+"P412","Masindrano","Accepted, analysed",NA,"Man",40,5,5,2,3,NA,NA,NA,NA,NA,NA
+"P413","Masindrano","Accepted, analysed",NA,"Man",40,3,4,2,2,NA,NA,NA,NA,NA,NA
+"P414","Masindrano","Accepted, analysed",NA,"Man",43,5,7,3,4,NA,NA,NA,NA,NA,NA
+"P415","Masindrano","Accepted, analysed",NA,"Man",44,2,8,4,4,NA,NA,NA,NA,NA,NA
+"P416","Masindrano","Accepted, analysed",NA,"Woman",44,5,5,3,2,NA,NA,NA,NA,NA,NA
+"P417","Masindrano","Accepted, analysed",NA,"Man",45,5,5,1,4,NA,NA,NA,NA,NA,NA
+"P418","Masindrano","Accepted, analysed",NA,"Man",46,9,5,2,3,NA,NA,NA,NA,NA,NA
+"P419","Masindrano","Accepted, analysed",NA,"Man",48,12,3,2,1,NA,NA,NA,NA,NA,NA
+"P420","Masindrano","Accepted, analysed",NA,"Man",48,12,8,2,6,NA,NA,NA,NA,NA,NA
+"P421","Masindrano","Accepted, analysed",NA,"Man",50,5,8,2,6,NA,NA,NA,NA,NA,NA
+"P422","Masindrano","Accepted, analysed",NA,"Woman",50,6,4,1,3,NA,NA,NA,NA,NA,NA
+"P423","Masindrano","Accepted, analysed",NA,"Man",50,10,5,2,3,NA,NA,NA,NA,NA,NA
+"P424","Masindrano","Accepted, analysed",NA,"Man",50,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P425","Masindrano","Accepted, analysed",NA,"Man",52,8,8,3,5,NA,NA,NA,NA,NA,NA
+"P426","Masindrano","Accepted, analysed",NA,"Man",53,3,7,3,4,NA,NA,NA,NA,NA,NA
+"P427","Masindrano","Accepted, analysed",NA,"Woman",53,5,3,2,1,NA,NA,NA,NA,NA,NA
+"P428","Masindrano","Accepted, analysed",NA,"Man",55,5,4,2,2,NA,NA,NA,NA,NA,NA
+"P429","Masindrano","Accepted, analysed",NA,"Man",56,6,1,1,0,NA,NA,NA,NA,NA,NA
+"P430","Masindrano","Accepted, analysed",NA,"Man",58,9,3,2,1,NA,NA,NA,NA,NA,NA
+"P431","Masindrano","Accepted, analysed",NA,"Man",59,3,4,4,0,NA,NA,NA,NA,NA,NA
+"P432","Masindrano","Accepted, analysed",NA,"Man",59,9,2,1,1,NA,NA,NA,NA,NA,NA
+"P433","Masindrano","Accepted, analysed",NA,"Man",60,3,1,1,0,NA,NA,NA,NA,NA,NA
+"P434","Masindrano","Accepted, analysed",NA,"Man",60,5,7,5,2,NA,NA,NA,NA,NA,NA
+"P435","Masindrano","Accepted, analysed",NA,"Woman",60,4,1,1,0,NA,NA,NA,NA,NA,NA
+"P436","Masindrano","Accepted, analysed",NA,"Man",66,5,2,2,0,NA,NA,NA,NA,NA,NA
+"P437","Masindrano","Accepted, analysed",NA,"Man",68,2,3,2,1,NA,NA,NA,NA,NA,NA
+"P438","Masindrano","Accepted, analysed",NA,"Man",69,4,9,3,6,NA,NA,NA,NA,NA,NA
+"P439","Masindrano","Accepted, analysed",NA,"Man",69,1,3,2,1,NA,NA,NA,NA,NA,NA
+"P440","Masindrano","Accepted, analysed",NA,"Man",70,1,1,1,0,NA,NA,NA,NA,NA,NA
+"P441","Masindrano","Accepted, analysed",NA,"Woman",72,5,5,4,1,NA,NA,NA,NA,NA,NA
+"P442","Masindrano","Accepted, analysed",NA,"Man",72,0,4,2,2,NA,NA,NA,NA,NA,NA
+"P443","Masindrano","Accepted, excluded","Removed during manual data processing","Man",49,9,5,4,1,NA,NA,NA,NA,NA,NA
+"P444","Masindrano","Declined valuation question",NA,"Woman",22,4,2,1,1,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE
+"P445","Masindrano","Declined valuation question",NA,"Man",26,7,4,2,2,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P446","Masindrano","Declined valuation question",NA,"Man",45,4,3,2,1,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P447","Masindrano","Declined valuation question",NA,"Man",47,5,4,2,2,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
+"P448","Masindrano","Declined valuation question",NA,"Man",61,3,1,1,0,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE
