@@ -1,4 +1,4 @@
-# Local compensation benchmarks to incite households to commit to forest conservation commitment around Masoala National Park (Madagascar)
+# What price to protect forests? Compensation benchmarks for land users to support forest conservation around Masoala National Park, Madagascar
 
 R code and processed, anonymised data for the analysis of household willingness to accept (WTA) monthly compensation for a conditional commitment to stop damaging and clearing the forest in and around Masoala National Park (Mahalevona valley, six villages, 408 analysed households). WTA was elicited with a double-bounded dichotomous choice question, followed by an open-ended question and a question on confidence in the answers.
 
@@ -64,6 +64,10 @@ R 4.4.3. Packages (versions from `results/sessionInfo_*.txt`):
 Random seeds are set in scripts 04 (bootstrap), 07 and 10 (simulated p-values).
 
 Ethnicity, native status and livelihood shares in Table S1, and the pilot survey in Table S2, come from survey variables that are not in the archived dataset.
+
+## Changes in version 2.1.1
+
+- Title updated to the final title of the manuscript. No change to code, data or results.
 
 ## Changes in version 2.1.0
 

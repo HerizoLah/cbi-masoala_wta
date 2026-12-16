@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Local compensation benchmarks to incite households to commit to forest conservation commitment around Masoala National Park (Madagascar)"
+title: "What price to protect forests? Compensation benchmarks for land users to support forest conservation around Masoala National Park, Madagascar"
 message: "If you use this repository, please cite it as follows."
 type: dataset
 authors:
@@ -16,5 +16,5 @@ keywords:
   - contingent valuation
   - conservation basic income
 license: "MIT"
-version: "2.1.0"
-date-released: 2026-12-15
+version: "2.1.1"
+date-released: 2026-12-16
